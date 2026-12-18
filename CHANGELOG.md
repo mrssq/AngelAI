@@ -2,7 +2,7 @@
 
 ## 1.0.0
 
-First public release candidate for the academic project.
+First public release of AngelAI, an academic project at Hebron University.
 
 - Bilingual planning, missing-field clarification, typed operations and an explicit approval workflow.
 - Persistent simulation, activity history, JSON reports and restart-aware replanning.

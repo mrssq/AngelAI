@@ -793,15 +793,11 @@ function App() {
                 "بإشراف المهندس إبراهيم الشريف",
               )}
             </p>
-            {[
-              "Wadee Firas Al-Arja · وديع عرجا",
-              "Saber Thawabteh · صابر ثوابته",
-              "Jawad Fawara · جواد فوارعة",
-            ].map((student) => (
-              <div dir="ltr" className="fact" key={student}>
-                {student}
-              </div>
-            ))}
+            <h4>{t("Project creator and lead developer", "منشئ المشروع والمطوّر الرئيسي")}</h4>
+            <div className="fact" dir="ltr">Wadee Firas Al-Arja · وديع فراس العرجا</div>
+            <h4>{t("Academic team members", "أعضاء الفريق الأكاديمي")}</h4>
+            <div className="fact" dir="ltr">Saber Thawabteh · صابر ثوابته</div>
+            <div className="fact" dir="ltr">Jawad Fawara · جواد فوارعة</div>
           </div>
         </>
       )}

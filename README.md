@@ -33,7 +33,7 @@ Use a Windows x64 client with a browser, CPython 3.11 x64 including Tcl/Tk, [uv]
 
 Setup installs the locked Python environment and builds the web UI if `dist/index.html` is missing. Keep the console open. The browser should show **Simulation** and **Local rules**. No model, cloud key, administrator privileges or domain connection is required. Stop the source launcher with Ctrl+C.
 
-For a packaged Windows client demo, extract the complete folder and follow [the demo instructions](DEMO-START.txt). The executable depends on the accompanying runtime files.
+For a packaged Windows client demo, download the Windows x64 archive and checksum file from [the v1.0.0 release](https://github.com/mrssq/AngelAI/releases/tag/v1.0.0). Verify the archive, extract the complete folder and follow [the demo instructions](DEMO-START.txt). The executable depends on the accompanying runtime files.
 
 ### Try a DNS change
 
@@ -86,12 +86,16 @@ Browser tests require Google Chrome. See [build and verification](docs/BUILD.md)
 
 **Hebron University — Faculty of Information Technology**
 
-| Developers | Supervisor |
+Wadee Firas Al-Arja created AngelAI and is its sole software developer.
+
+| Role | Name |
 | --- | --- |
-| Wadee Firas Al-Arja<br>Saber Thawabteh<br>Jawad Fawara | Eng. Ibrahim Al-Sharif |
+| Project creator and lead developer | Wadee Firas Al-Arja |
+| Academic team members | Saber Thawabteh and Jawad Fawara |
+| Supervisor | Eng. Ibrahim Al-Sharif |
 
 [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · [Third-party notices](docs/THIRD_PARTY.md)
 
 ## License
 
-The project license is pending owner approval. Third-party components retain their own licenses.
+Copyright © 2026 Wadee Firas Al-Arja. The original AngelAI code owned by Wadee Firas Al-Arja is available under the [MIT License](LICENSE). [Third-party components](docs/THIRD_PARTY.md) retain their own licenses.

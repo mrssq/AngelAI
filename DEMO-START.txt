@@ -17,5 +17,6 @@ Simulation state persists in %LOCALAPPDATA%\AngelAI\simulation.sqlite.
 Back up the closed database before trying another version.
 
 Hebron University — Faculty of Information Technology
-Wadee Firas Al-Arja, Saber Thawabteh and Jawad Fawara
+Wadee Firas Al-Arja is the project creator, lead developer and sole software developer.
+Saber Thawabteh and Jawad Fawara are academic team members.
 Supervised by Eng. Ibrahim Al-Sharif

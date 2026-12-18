@@ -2,7 +2,13 @@
 
 The UI uses React, React DOM, Scheduler, Lucide and locally served Inter and Noto Sans Arabic fonts. See package-lock.json for build tools and uv.lock for Python packages. The table also includes development dependencies. Regenerate it with the locked environment using tools/notices.py.
 
-The Windows client demo includes [CPython](LICENSES/CPython.txt), [OpenSSL](LICENSES/OpenSSL-3.txt), [libffi](LICENSES/libffi.txt), [Tcl](LICENSES/Tcl-8.6.txt) and [Tk](LICENSES/Tk.txt). The Visual C++ runtime is a system prerequisite. The demo and source archive omit model weights. Separate full builds use Qwen2.5, llama.cpp and LLVM OpenMP. Review and supply the applicable upstream notices before redistributing any full build. See [component review](RESEARCH.md).
+The Windows client demo includes [CPython](LICENSES/CPython.txt), [OpenSSL](LICENSES/OpenSSL-3.txt), [libffi](LICENSES/libffi.txt), [Tcl](LICENSES/Tcl-8.6.txt) and [Tk](LICENSES/Tk.txt). The Visual C++ runtime is a system prerequisite.
+
+Keep the license directory with the Windows demo. It covers [Vite's module preload helper](LICENSES/vite.txt), the [Expat parser](LICENSES/Expat.txt) and [libmpdec](LICENSES/libmpdec.txt). The latter two notices come from the CPython 3.11.16 [Expat distribution](https://github.com/python/cpython/blob/v3.11.16/Modules/expat/COPYING) and [decimal sources](https://github.com/python/cpython/blob/v3.11.16/Modules/_decimal/libmpdec/mpdecimal.c). [SQLite](https://www.sqlite.org/copyright.html) is in the public domain. The [PyInstaller bootloader exception](https://pyinstaller.org/en/stable/license.html) covers packaging the application. The unmodified [certifi 2026.11.20 source distribution](https://pypi.org/project/certifi/2026.11.20/#files) is available under [MPL 2.0](https://www.mozilla.org/MPL/2.0/). The public CA bundle is included as plain text in the demo.
+
+The UI uses unmodified font files under the SIL Open Font License. Lucide includes icons derived from Feather. Both sets of icon notices are in the Lucide license below.
+
+The demo and source archive omit model weights. Separate full builds use Qwen2.5, llama.cpp and LLVM OpenMP. Review and supply the applicable upstream notices before redistributing any full build. See [component review](RESEARCH.md).
 
 | Component | Installed version | License text |
 |---|---|---|

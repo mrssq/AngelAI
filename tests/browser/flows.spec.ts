@@ -70,6 +70,26 @@ test("both languages of every catalog example produce the intended task", async 
     }
   }
 });
+test("About distinguishes development and academic roles in both languages", async ({ page }) => {
+  await page.getByRole("button", { name: "About", exact: true }).click();
+  const main = page.locator("main");
+  await expect(main.locator("h4 + .fact")).toHaveText([
+    /Wadee Firas Al-Arja/,
+    /Saber Thawabteh/,
+  ]);
+  await expect(main.getByText(/Jawad Fawara/)).toBeVisible();
+  await expect(main.getByText(/Eng. Ibrahim Al-Sharif/)).toBeVisible();
+  await expect(main.locator("h4")).toHaveText([
+    "Project creator and lead developer",
+    "Academic team members",
+  ]);
+  await page.getByRole("button", { name: "العربية" }).click();
+  await expect(main.locator("h4")).toHaveText([
+    "منشئ المشروع والمطوّر الرئيسي",
+    "أعضاء الفريق الأكاديمي",
+  ]);
+});
+
 test("every navigation destination", async ({ page }) => {
   const items = page.locator("aside nav button,aside footer button");
   expect(await items.count()).toBe(15);

@@ -1,0 +1,21 @@
+AngelAI 1.0.0 | Windows x64 simulation
+
+Extract the entire folder to a private, writable location on a Windows client.
+Use a browser and the Microsoft Visual C++ v14 x64 runtime. Verify the archive
+against the published checksum. This academic demonstration is unsigned.
+Follow local software policy. Do not disable Windows protections.
+
+Open AngelAI-Demo.exe without administrator privileges. Keep the controller
+open, confirm Simulation and choose Local rules. Try "Create DNS zone lab.test".
+Review the proposal, type SIMULATE when prompted and approve. See docs/DEMO.md.
+Use Exit on the controller after work finishes.
+
+The demo omits the PowerShell worker, model weights and model runtime.
+Optional cloud providers need separate credentials and network access.
+Use synthetic examples only. Treat the launch link and exported JSON as private.
+Simulation state persists in %LOCALAPPDATA%\AngelAI\simulation.sqlite.
+Back up the closed database before trying another version.
+
+Hebron University — Faculty of Information Technology
+Wadee Firas Al-Arja, Saber Thawabteh and Jawad Fawara
+Supervised by Eng. Ibrahim Al-Sharif

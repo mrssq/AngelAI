@@ -1,0 +1,16 @@
+[project]
+name="angelai"
+version="1.0.0"
+requires-python=">=3.11,<3.14"
+dependencies=["fastapi>=0.118,<1","uvicorn>=0.35,<1","httpx>=0.28,<1","pydantic>=2.11,<3"]
+
+[dependency-groups]
+dev=[
+    "pyinstaller>=6.17,<7",
+    "pytest>=8,<10",
+    "ruff>=0.12,<1",
+]
+
+[tool.pytest.ini_options]
+testpaths=["tests"]
+pythonpath=["."]

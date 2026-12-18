@@ -1,0 +1,3 @@
+Trial,Task,Method,Mode,Operator,Guest build,Baseline ID,Setup seconds,Start UTC,End UTC,Elapsed seconds,Manual steps,Interventions,Requested checks,Matched checks,Accuracy,Errors,Error handling,Recovery seconds,Verification result,Evidence file,Notes
+,,Manual,Live guest,,,,,,,,,,,,,,,,,,
+,,AngelAI,Live guest,,,,,,,,,,,,,,,,,,

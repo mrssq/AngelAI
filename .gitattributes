@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+# Byte-for-byte integrity is checked before packaging and in frozen mode.
+angel/Guest.ps1 -text
+*.png binary
+docs/LICENSES/* -text

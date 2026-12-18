@@ -6,7 +6,7 @@ Run on 18 December 2026 on a Windows x64 client. The source and packaged checks 
 | --- | --- |
 | Locked Python environment | uv resolved 32 entries, installed 30 packages and reported no compatibility errors |
 | Python tests | 142 passed, 1 skipped, 1 warning. Repeated in a separate Git clone with the same counts |
-| Browser suite | 6 passed in Chrome, then 6 passed in the clone. Includes Arabic layout, DNS approval, JSON download, input refusal, navigation and company planning |
+| Browser suite | 7 passed in Chrome in a fresh clone. Covers Arabic layout, DNS approval, JSON download, input refusal, navigation, company planning and bilingual project credits |
 | TypeScript and Vite | Built twice. All six output files had matching SHA-256 values between the two builds |
 | PowerShell | Parsed with PowerShell 7.6.9 without syntax errors. The worker digest matched in the clone |
 | Dependency checks | npm audit reported zero known issues. pip-audit reported no known vulnerabilities across 30 installed Python packages |
@@ -24,6 +24,12 @@ Run on 18 December 2026 on a Windows x64 client. The source and packaged checks 
 See [build instructions](docs/BUILD.md). The first staging pass omitted the demonstration guide required by the rehearsal test. Restoring the sanitized seven-request guide fixed that failure. The guest identity integration test remained skipped because it requires separate live authorization. Starlette warned about its test client using httpx.
 
 Direct npm downloads encountered TLS errors on this workstation. The missing lucide-react archive was recovered from an existing local cache and checked against the lockfile SHA-512. Setup then completed with offline npm. The separate checkout used populated caches and fresh dependency directories. Package and source locks remained unchanged. The full model evaluation used verified cached assets. Fresh downloads on a second machine and bit-for-bit executable reproducibility were not tested.
+
+## Final release checks
+
+After the credits update, a fresh checkout using the locked packages from the local caches passed the Python and browser suites above. Two builds of the updated UI produced six matching file hashes. The Windows demo was rebuilt from this checkout and passed the isolated simulation check. PyInstaller warned about the optional `tzdata` import. The application does not directly use named time zones. Vite ignored two Lucide client directives. No tests failed.
+
+The full lab build and Qwen results above are from the earlier verification, before the credits update. These components are excluded from the public demo.
 
 ## Boundaries
 
